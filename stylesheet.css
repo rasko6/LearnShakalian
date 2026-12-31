@@ -22,6 +22,9 @@ body.dark-theme{
   padding-top: 6%;
   padding-bottom: 6rem;
 }
+.shakalfont{
+  font-family: 'SHAKAL-FINAL'; font-size: 30px; font-weight: 200;
+}
 #quiz {
   display: flex;
   flex-wrap: wrap;
